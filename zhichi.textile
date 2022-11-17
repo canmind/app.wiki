@@ -1,0 +1,64 @@
+<html>
+    <head>
+        <title>
+            技术支持
+        </title>
+        <meta charset="utf-8">
+        <meta name="format-detection" content="telephone=no">
+        <meta name="viewport" content="width=device-width,user-scalable=no,viewport-fit=cover">
+        <meta name="x5-orientation" content="portrait">
+        <script type="text/javascript">
+var app_qq_config = {"appid":"","name":"","id":1};
+var app_wx_config = {"appid":"","name":"","id":1};
+var sdi_aid="2020121612432711461";!function(i,o){"use strict";function a(){return parseFloat(i.getComputedStyle(s,null)["font-size"])}function e(){var e,t,n;r?(t=s.offsetWidth||i.screen.width,r!=t&&((n=o.createElement("style")).innerHTML="@media only screen and (width: "+t+"px) {html{font-size: "+.3125*t+"px !important;}}",o.getElementsByTagName("head")[0].appendChild(n),i.removeEventListener("orientationchange",d))):(r=s.offsetWidth||i.screen.width,(e=o.createElement("div")).style.width="10rem",s.appendChild(e),t=r/3.2/(e.offsetWidth/10)*a(),s.style.fontSize=t+"px",(n=a())!==t&&(1+t<n||n<t-1)&&(s.style.fontSize=t/n*t+"px"),s.removeChild(e))}function d(){setTimeout(function(){e()},300)}var r,s=o.documentElement;e(),i.addEventListener("orientationchange",d)}(window,document),function(){var e=window.navigator.userAgent.toLowerCase();e.indexOf("ipad")<0&&e.indexOf("iphone")<0&&e.indexOf("android")<0&&((e=document.createElement("style")).innerHTML="html{font-size:156.25px !important;width:500px;margin:0 auto !important;}body{cursor:default;-webkit-user-select:auto;transform:matrix(1,0,0,1,0,0);}",document.head.appendChild(e))}()
+        </script>
+        <style type="text/css">
+a,body,div,h1,h2,h3,h4,h5,html,img,li,p,span,ul{margin:0;padding:0}a{text-decoration:none}body{cursor:pointer;-webkit-user-select:none;font-family:sans-serif;line-height:1.5;-webkit-text-size-adjust:none;-webkit-tap-highlight-color:none;-webkit-tap-highlight-color:transparent}li,ul{list-style:none}input:focus{outline:0}input[type=button]{-webkit-appearance:none}input,textarea{font-family:sans-serif}.tuwenimage{background-size:cover;width:100%;display:inline-block;vertical-align:top}.tuwenqrcode{width:100%;position:relative}.layer{background-size:100%;background-repeat:no-repeat;position:relative;word-wrap:break-word;word-break:break-all;left:0}body{font-size:.12rem}html{height:100%}.tuwenVideo{width:100%;padding:28.22580645161291% 0;position:relative;z-index:1}.tuwenVideo iframe{width:100%;height:100%;position:absolute;top:0;left:0}.layer a[href]:not(.layer){z-index:1;position:relative}#sdiMessage:empty,body>.layer{display:none}.layer1,.layer2{margin-left:auto;margin-right:auto}#sdiMessage{z-index:99999999;position:fixed;left:50%;top:50%;-webkit-transform:translate3d(-50%,-50%,0);line-height:2;font-size:.11946667rem;background:rgba(51,51,51,.7);padding:.05973333rem .1024rem;white-space:nowrap;border-radius:.04266667rem;color:#fff;pointer-events:none;text-align:center;-webkit-animation:.5s ease 2.5s 1 normal both running fadeOut}@-webkit-keyframes fadeOut{0%{opacity:1}100%{opacity:0}}.layer:before{content:"";position:absolute;top:0;left:0;width:100%;height:100%}body{padding-top:.00853333rem;margin-top:-.00853333rem;padding-bottom:.00853333rem;font-size:.1024rem}.scenes0 .layer1,.scenes0 .layer2{display:block}.layer1{width:2.5088rem;text-align:center;margin-top:.34133333rem;font-size:.1536rem;font-weight:700}.layer2{width:2.816rem;margin-top:.21333333rem;font-size:.11946667rem}
+        </style>
+    </head>
+    <body style="display:none" class="scenes0">
+        <div class="layer layer1 tuwen" id="layer1">
+            
+        </div>
+        <div class="layer layer2 tuwen" id="layer2">
+            如果您在使用过程中有问题请留言或发邮件我。
+            <div>
+                <br>
+                <div>
+                    邮箱地址：tyuiopasgifatiya@gmail.com
+                </div>
+                <div>
+                    <br>
+                </div>
+                <div>
+                   谢谢!
+                </div>
+                <div>
+                    <br>
+                </div>
+                <div>
+                    If you have any questions, please leave a message or send me an email.
+                </div>
+                <div>
+                    <br>
+                </div>
+                <div>
+                    Email：tyuiopasgifatiya@gmail.com
+                </div>
+                <div>
+                    <br>
+                </div>
+                <div>
+                   Thank you!
+                </div>
+                <div>
+                    <br>
+                </div>
+              
+            </div>
+        </div>
+    </body><script type="text/javascript">
+</script><script type="text/javascript">
+!function(f,m){m.addEventListener("load",function(){var u=f.head;setTimeout(function(){var t=f.querySelectorAll("img[data-bgsrc]"),e=t.length,n=0,c=function(){e<=n||(t[n].onload=function(){n++,c()},t[n].src=t[n].getAttribute("data-bgsrc"))};c(),f.body.style.display="block";var r,o,a;r="//webcdn.m.qq.com/sdi/nb/vjs/13c09ef4.js",o=function(){m.require(["index"],"function"==typeof supplement?supplement:void 0)},(a=f.createElement("script")).src=r,o&&(a.onload=function(){o()}),u.appendChild(a);for(var i,d=f.querySelectorAll("img[data-src],iframe[data-src]"),l=d.length,s=0;s<l;s++)(i=d[s].getAttribute("data-src"))&&(d[s].src=i)},0)})}(document,window)
+        </script>
+</html>
