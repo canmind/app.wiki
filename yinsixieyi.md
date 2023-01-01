@@ -1,131 +1,69 @@
-("we") is fully aware of the importance of personal information to you, and we will protect your personal information and privacy in accordance with laws and regulations. We are committed to maintaining your trust in us and protecting your personal information. This application respects and protects the personal privacy of all users who use the service. In order to provide you with more accurate and personalized services, this application will use and disclose your personal information in accordance with the provisions of this Privacy Policy. However, this application will treat this information with a high degree of diligence and prudence. Except as otherwise provided in this Privacy Policy, this application will not disclose or provide this information to third parties without your prior permission. This application will update this privacy policy from time to time. When you agree to the application service agreement, you are deemed to have agreed to the entire content of this privacy policy. This privacy policy is an integral part of this application service use agreement.
+Ball privacy policy
+Ball respects and protects the personal privacy of all users of ball network services. In order to provide you with more accurate and personalized services, Ball will use and disclose your personal information in accordance with this privacy policy. However, Ball will treat such information with a high degree of diligence and prudence. Unless otherwise specified in this privacy policy, ball will not disclose such information to the public or provide it to a third party without your prior permission. Ball will update this privacy policy from time to time. When you agree to the use agreement of the ball network service, you are deemed to have agreed to all the contents of this privacy policy. This privacy policy is an integral part of the ball network service use agreement.
 
-Please read and understand this Privacy Protection Agreement carefully before using our products (or services).
 
-If you do not agree to the terms of this Privacy Protection Agreement, we cannot provide you with complete products and services, and you can also choose to stop using it. When you choose to continue or use it again, it will be deemed that you accept and acknowledge that we will process your relevant information in accordance with the terms of this agreement, based on what is necessary to provide products and services.
+1. Scope of application
+a) When you register your ball account,
+The personal registration information you provided according to the requirements of ball (except for the enterprise name and relevant industrial and commercial registration information required by laws and regulations);
+b) When you use the ball network service or visit the ball platform web page, ball automatically receives and records the information on your browser and iPhone or iPad, including but not limited to your IP address, browser type, language used, access date and time, software and hardware feature information, and the web page records you need;
+c) The user's personal data obtained by ball from business partners through legal channels. You understand and agree that the following information is not applicable to this privacy policy:
+a) The keyword information you enter when using the search service provided by the ball platform;
+b) Relevant information and data collected by Ball that you have published in Ball, including but not limited to participation activities, transaction information and evaluation details;
+c) Violation of legal provisions or ball rules and the measures taken by ball against you.
 
-Collection and use of personal information
-Collection of Personal Information
+2. Use of information
+a) Ball will not provide, sell, rent, share or trade your personal information to any unrelated third party unless
+To your permission, or the third party and ball (including ball affiliates) provide services for you individually or jointly, and after the end of the service, they will be prohibited from accessing all these materials, including those they can access previously.
+b) Ball also does not allow any third party to collect, edit, sell or distribute your personal information for free by any means. If any ball platform user engages in the above activities, ball has the right to terminate the service agreement with the user immediately upon discovery.
+c) For the purpose of serving users, ball may provide you with information you are interested in by using your personal information, including
+But not limited to sending you product and service information, or sharing information with ball partners so that they can send you information about their products and services (the latter requires your prior consent).
 
-During your use of "Yinyuehu" software and related services, we will expressly state to you the purpose, method and scope of collection and use in accordance with the principles of legality, legitimacy and necessity to collect information. In order to provide better services and more complete functions to all users, we may collect, store and use information about you to ensure the normal basic operation of products; at the same time, we are continuously optimizing and improving products and services; and guaranteeing Your relevant information may also be collected, used, and stored when the products, services and users are safe. If you do not provide relevant information, you may not be able to register as a user of yinyuehui or enjoy some of the services or functions we provide, or you may not be able to achieve the intended effect of related services.
+3. Information disclosure Under the following circumstances, ball will disclose all or part of your personal information according to your personal will or legal provisions:
+a) Disclosure to a third party with your prior consent;
+b) To provide the products and services you require, you must share your personal information with a third party;
+c) Disclose to a third party or administrative or judicial authorities according to relevant provisions of laws or requirements of administrative or judicial authorities;
+d) If you violate the relevant laws and regulations of China or the ball service agreement or relevant rules, you need to report to a third party
+disclosure;
+e) If you are a qualified intellectual property complainant and have filed a complaint, you should disclose it to the respondent at the request of the respondent so that both parties can handle possible rights disputes;
+f) In a transaction created on the ball platform, if any party to the transaction performs or partially performs the transaction obligations and requests information disclosure, ball has the right to decide to provide the user with the necessary information such as the contact information of the counterparty to facilitate the completion of the transaction or the resolution of the dispute.
+g) Other disclosures that the ball deems appropriate according to laws, regulations or website policies.
 
-(1) The information you filled in when registering an account
+4. When you upload and save pictures, you need to provide device storage read and write permission. If you refuse to provide authorization, you will not be able to upload, save the audio and video produced and edited, but it will not affect your normal use of other functions of ball.
+a) When you upload face pictures and template pictures containing facial feature data information and use the ball magic face changing function, we will ask you to grant us access to cameras and albums to obtain photos on mobile devices. After obtaining your authorization, we will use the corresponding api to analyze facial feature data, identify the position and shape of the five senses in the photo, process the photo, and feed back the renderings to you. Such renderings will not contain any personally identifiable information. For the above data, photos and renderings, we will neither store nor share/process them with any third party. The purpose of such information is only to operate the facial recognition function of the application (including but not limited to aging effect, gender transformation effect, face fusion effect, face changing/face changing effect, and filter effect). Your facial features are saved by the carrier (such as a handheld computer or other intelligent handheld terminal device) and its system at the time you upload the face image. Ball will not save your facial features, Unless you take the initiative to upload or get your permission in advance
 
-For example, the nickname and mobile number you entered during registration.
+5. Cookie usage
+a) If you do not refuse to accept cookies, ball will set or access cookies on your mobile phone
+So that you can log in or use the ball platform services or functions that depend on cookies. The use of cookies by ball can provide you with more considerate personalized services, including promotion services.
+b) You have the right to accept or reject cookies. You can refuse to accept cookies by modifying your browser settings. However, if you choose to reject cookies, you may not be able to log in or use the ball network services or functions that depend on cookies.
+b) This policy will apply to the relevant information obtained through the cookies set by ball.
 
-(2) Information uploaded when you use the service
 
-For example: the avatar and basic personal information you upload when using our APP.
-
-(3) Information submitted by you through our customer service or participating in activities organized by us
-
-For example: information contained in the materials you submit to participate in our online activities.
-
-If you voluntarily provide personal information, you agree that we will process your personal information in accordance with the purposes and methods described in this policy. The above information you provide will continue to authorize us to use it during your use of this service. When you cancel your account, we will stop using and delete the above information.
-
-Information we obtain when you use the service
-(1) Log information
-
-When you use our services, we may automatically store mobile phone-related information as service log information: device information, such as device model, operating system version, etc.; software information, such as software version number; IP address.
-
-(2) Information obtained from third-party partners
-
-We may obtain information that you generate or share when you use third-party partner services. For example, when you use WeChat services, we will obtain the name and login time of your third-party partner service to facilitate your authorization management. Please read carefully the user agreement or privacy policy of the third-party partner service.
-
-How we use the information we collect
-We strictly abide by the provisions of laws and regulations and the provisions of users, and use the information of mobile phones for the following purposes. If we use your information beyond the following purposes, we will explain to you here and obtain your consent.
-
-(1) To provide you with services.
-
-(2) To meet your individual needs. For example, language settings, location settings, personalized services.
-
-(3) Product development and service optimization. For example, when our system fails, we will record and analyze the information generated when the system fails to optimize our services.
-
-(4) Security. For example, we use your information for authentication, security protection, archive backup, customer security services, etc.
-
-(5) Evaluate and improve the effectiveness of our promotional activities.
-
-(6) Management software. For example, software certification, software update and upgrade, etc.
-
-In order to give you a better experience, improve our services or other purposes with your consent, we may use the information collected through certain services for our other services subject to compliance with relevant laws and regulations.
-
-In order to ensure the security of the service and help us better understand the operation of our application, we may record relevant information. Such as how often you use the application, failure information, overall usage, performance data, and the source of the application. We do not combine the information we store in analytics software with personally identifiable information you provide in your application.
-
-Sharing
-We will not share your information with any third party outside of us without your consent.
-
-You can share your relevant information with your friends, family and other users through our services. For example, the text and photos you share publicly in WeChat Moments. Please note that this may contain sensitive information such as your personally identifiable information and personal property information. Please carefully consider disclosing your relevant personal sensitive information.
-
-V. Disclosure
-
-We will only disclose your information under the following circumstances and subject to industry-standard security measures:
-
-According to your needs, disclose the information you specify in the disclosure method you expressly agree to;
-
-When it is necessary to provide your information according to the requirements of laws, regulations, mandatory administrative law enforcement or judicial requirements, we may disclose your information according to the requested information type and disclosure method. Under the premise of compliance with laws and regulations, when we receive the above-mentioned request for information disclosure, we will require the recipient to issue corresponding legal documents, such as subpoenas or investigation letters. We strongly believe in being as transparent as possible about the information we are asked to provide, to the extent permitted by law. All requests are carefully reviewed to ensure they have a legitimate basis and are limited to data law enforcement has a legitimate right to obtain for specific investigative purposes.
-
-Personal information protection and security measures
-
-(1) We have used industry-standard security measures to protect the personal information you provide to prevent unauthorized access, public disclosure, use, modification, damage or loss of the data. We will take all reasonably practicable steps to protect your personal information.
-
-(2) We will take all reasonably practicable measures to ensure that irrelevant personal information is not collected. We will only retain your personal information for as long as is necessary to achieve the purposes described in this policy, unless an extension of the retention period is required or permitted by law.
-
-(3) The Internet is not an absolutely secure environment, and e-mails, instant messaging, and other communication methods with our users are not encrypted. We strongly recommend that you do not send personal information through such methods. Please use a complex password to help us keep your account secure.
-
-(4) The Internet environment is not 100% secure, and we will try our best to ensure or guarantee the security of any information you send to us. If our physical, technical, or management protection facilities are damaged, resulting in unauthorized access, public disclosure, tampering, or destruction of information, resulting in damage to your legitimate rights and interests, we will assume corresponding legal responsibilities.
-
-(5) In the event of an unfortunate personal information security incident, we will promptly inform you in accordance with the requirements of laws and regulations: the basic situation and possible impact of the security incident, the measures we have taken or will take, and you can prevent and Recommendations to reduce risk, remedies for you, etc. We will promptly notify you of the relevant information of the event by email, letter, telephone, push notification, etc. When it is difficult to inform the subject of personal information one by one, we will take a reasonable and effective way to publish an announcement.
-
-At the same time, we will also proactively report the handling of personal information security incidents in accordance with the requirements of regulatory authorities.
-
-Your rights
-In accordance with relevant Chinese laws, regulations, standards, and common practices in other countries and regions, we guarantee that you exercise the following rights over your personal information:
-
-(1) Access to your personal information
-
-You have the right to access your personal information, subject to exceptions provided by laws and regulations. If you want to exercise your data access rights, you can do so yourself by:
-
-Account Information - If you wish to access or edit your profile information and payment information in your account, change your password, add security information or close your account, etc., you can do so by visiting the Personal Center.
-
-If you are unable to access this personal information through the above link, you can always send an email to [service@imajp.net](mailto:service@imajp.net). We will respond to your request for access within 15 days.
-
-We will provide you with other personal information generated during the use of our products or services as long as we do not need to invest too much. If you would like to exercise your data access rights, please send an email to [service@tudougogogo.top](mailto:service@tudougogogo.top).
-
-(2) Correction of your personal information
-
-You have the right to ask us to make corrections when you find that the personal information we process about you is inaccurate. You can apply for correction through the methods listed in "(1) Access to your personal information".
-
-If you are unable to correct this personal information via the link above, you can always send an email to [service@tudougogogo.top](mailto:service@tudougogogo.top). We will respond to your correction request within 15 days.
-
-(3) Delete your personal information
-
-You may request us to delete personal information in the following circumstances:
-
-If our handling of personal information violates laws and regulations;
-
-If we collect and use your personal information without your consent;
-
-If our handling of personal information violates our agreement with you;
-
-If you no longer use our products or services;
-
-If we no longer provide you with products or services.
-
-If we decide to respond to your deletion request, we will also notify the entities that have obtained your personal information from us and require them to delete it in a timely manner, unless otherwise required by laws and regulations, or these entities obtain your independent authorization.
-
-When you delete information from our service, we may not delete the corresponding information from the backup system immediately, but will delete the information when the backup is updated.
-
-How we handle children’s personal information
-Our products, websites and services are primarily aimed at adults. Children may not create their own user accounts without the consent of their parents or guardians.
-
-For the collection of children's personal information with parental consent, we will only use or publicly disclose this information as permitted by law, expressly consented by a parent or guardian, or necessary to protect the child.
-
-Although local laws and customs define children differently, we consider anyone under the age of 14 to be a child.
-
-If we discover that we have collected personal information from a child without first obtaining verifiable parental consent, we will try to delete the relevant data as soon as possible.
-
-How to update this privacy policy
-In order to provide you with better services, we and related services will be updated and changed from time to time, and we will revise this Privacy Policy from time to time. These revisions form part of this Privacy Policy and have the same effect as this Privacy Policy. Agree, we will not reduce your rights under this Privacy Policy currently in effect. After this privacy policy is updated, we will release the updated version on yinyuehui, and remind you of the updated content through official announcements or other appropriate means before the updated terms take effect, so that you can keep abreast of the latest version of this privacy policy.
-
-How to contact us
-If you have any questions, comments or suggestions and cooperation matters about this Privacy Policy, please contact us through the following methods: E-mail: [service@tudougogogo.top](mailto:service@tudougogogo.top), we will review the issues involved as soon as possible and reply within 30 days.
+6. Information Security
+a) The ball account has security protection functions. Please keep your user name and password information properly. Ball will ensure that your information will not be lost, abused or altered by encrypting user passwords and other security measures. Despite the aforementioned security measures, please note that there are no "perfect security measures" on the information network.
+b) When you use the ball network service to conduct online transactions, you will inevitably disclose your personal information, such as contact information or postal address, to the counterparty or potential counterparty. Please protect your personal information properly and provide it to others only when necessary. If you find that your personal information is leaked, especially the ball user name and password, please contact the ball customer service immediately so that ball can take corresponding measures
+b) Relevant information and data collected by Ball that you have published in Ball, including but not limited to participation activities, transaction information and evaluation details;
+c) Violation of legal provisions or ball rules and the measures taken by ball against you.
+2. Use of information
+a) Ball will not provide, sell, rent, share or trade your personal information to any unrelated third party unless
+To your permission, or the third party and ball (including ball affiliates) provide services for you individually or jointly, and after the end of the service, they will be prohibited from accessing all these materials, including those they can access previously.
+b) Ball also does not allow any third party to collect, edit, sell or distribute your personal information for free by any means. If any ball platform user engages in the above activities, ball has the right to terminate the service agreement with the user immediately upon discovery.
+c) For the purpose of serving users, ball may provide you with information you are interested in by using your personal information, including
+But not limited to sending you product and service information, or sharing information with ball partners so that they can send you information about their products and services (the latter requires your prior consent).
+3. Information disclosure Under the following circumstances, ball will disclose all or part of your personal information according to your personal will or legal provisions:
+a) Disclosure to a third party with your prior consent;
+b) To provide the products and services you require, you must share your personal information with a third party;
+c) Disclose to a third party or administrative or judicial authorities according to relevant provisions of laws or requirements of administrative or judicial authorities;
+d) If you violate the relevant laws and regulations of China or the ball service agreement or relevant rules, you need to report to a third party
+disclosure;
+e) If you are a qualified intellectual property complainant and have filed a complaint, you should disclose it to the respondent at the request of the respondent so that both parties can handle possible rights disputes;
+f) In a transaction created on the ball platform, if any party to the transaction performs or partially performs the transaction obligations and requests information disclosure, ball has the right to decide to provide the user with the necessary information such as the contact information of the counterparty to facilitate the completion of the transaction or the resolution of the dispute.
+g) Other disclosures that the ball deems appropriate according to laws, regulations or website policies.
+4. Information storage and exchange The information and materials about you collected by Ball will be stored on the servers of Ball and/or its affiliated companies. These information and materials may be transmitted to your country, region or outside the country where Ball collects information and materials, and will be accessed, stored and displayed outside the country.
+5. Cookie usage
+a) If you do not refuse to accept cookies, ball will set or access cookies on your mobile phone
+So that you can log in or use the ball platform services or functions that depend on cookies. The use of cookies by ball can provide you with more considerate personalized services, including promotion services.
+b) You have the right to accept or reject cookies. You can refuse to accept cookies by modifying your browser settings. However, if you choose to reject cookies, you may not be able to log in or use the ball network services or functions that depend on cookies.
+c) This policy will apply to the relevant information obtained through the cookies set by ball.
+6. Information Security
+a) The ball account has security protection functions. Please keep your user name and password information properly. Ball will ensure that your information will not be lost, abused or altered by encrypting user passwords and other security measures. Despite the aforementioned security measures, please note that there are no "perfect security measures" on the information network.
+b) When you use the ball network service to conduct online transactions, you will inevitably disclose your personal information, such as contact information or postal address, to the counterparty or potential counterparty. Please protect your personal information properly and provide it to others only when necessary. If you find that your personal information is leaked, especially the ball user name and password, please contact the ball customer service immediately so that ball can take corresponding measures.
